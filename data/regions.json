@@ -1,0 +1,74 @@
+{
+  "regions": [
+    {
+      "id": "KOREA",
+      "name": "한국 신화·설화",
+      "stats": [
+        "PHY",
+        "PAS"
+      ]
+    },
+    {
+      "id": "EAST_ASIA",
+      "name": "동아시아 신화·역사",
+      "stats": [
+        "PAS",
+        "AGI"
+      ]
+    },
+    {
+      "id": "GREEK",
+      "name": "그리스·로마 신화",
+      "stats": [
+        "SHO",
+        "AGI"
+      ]
+    },
+    {
+      "id": "NORSE",
+      "name": "북유럽 신화",
+      "stats": [
+        "PHY",
+        "DEF"
+      ]
+    },
+    {
+      "id": "INDIA",
+      "name": "인도 신화",
+      "stats": [
+        "AGI",
+        "DRI"
+      ]
+    },
+    {
+      "id": "EUROPE",
+      "name": "유럽 전설",
+      "stats": [
+        "DEF",
+        "PAS"
+      ]
+    },
+    {
+      "id": "WORLD",
+      "name": "아프리카·세계 민속 설화",
+      "stats": [
+        "PHY",
+        "DRI"
+      ]
+    }
+  ],
+  "synergy": [
+    {
+      "count": 2,
+      "bonus": 2
+    },
+    {
+      "count": 3,
+      "bonus": 4
+    },
+    {
+      "count": 4,
+      "bonus": 6
+    }
+  ]
+}

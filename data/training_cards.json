@@ -1,0 +1,31 @@
+{
+  "grades": [
+    { "id": "NORMAL", "name": "일반", "value": 1, "dropRate": 0.5 },
+    { "id": "ADVANCED", "name": "고급", "value": 2, "dropRate": 0.3 },
+    { "id": "RARE", "name": "희귀", "value": 3, "dropRate": 0.14 },
+    { "id": "HERO", "name": "영웅", "value": 5, "dropRate": 0.05 },
+    { "id": "LEGEND", "name": "전설", "value": 7, "dropRate": 0.01 }
+  ],
+  "cards": [
+    { "id": "PIVO_STRIKER", "name": "스트라이커 카드", "position": "PIVO", "stat": "SHO", "dropRate": 0.08 },
+    { "id": "PIVO_POWER", "name": "파워 카드", "position": "PIVO", "stat": "PHY", "dropRate": 0.08 },
+    { "id": "PIVO_FINISH_DRIBBLE", "name": "피니시 드리블 카드", "position": "PIVO", "stat": "DRI", "dropRate": 0.08 },
+    { "id": "ALA_TECHNICIAN", "name": "테크니션 카드", "position": "ALA", "stat": "DRI", "dropRate": 0.08 },
+    { "id": "ALA_PLAYMAKER", "name": "플레이메이커 카드", "position": "ALA", "stat": "PAS", "dropRate": 0.08 },
+    { "id": "ALA_SPEED", "name": "스피드 카드", "position": "ALA", "stat": "AGI", "dropRate": 0.08 },
+    { "id": "FIXO_DEFENSE", "name": "수비 전술 카드", "position": "FIXO", "stat": "DEF", "dropRate": 0.08 },
+    { "id": "FIXO_BUILDUP", "name": "빌드업 카드", "position": "FIXO", "stat": "PAS", "dropRate": 0.08 },
+    { "id": "FIXO_PHYSICAL", "name": "피지컬 카드", "position": "FIXO", "stat": "PHY", "dropRate": 0.08 },
+    { "id": "GK_REFLEX", "name": "반사신경 카드", "position": "GK", "stat": "AGI", "dropRate": 0.08 },
+    { "id": "GK_TACTICS", "name": "골키퍼 전술 카드", "position": "GK", "stat": "DEF", "dropRate": 0.08 },
+    { "id": "GK_AERIAL", "name": "공중볼 장악 카드", "position": "GK", "stat": "PHY", "dropRate": 0.08 },
+    { "id": "COMMON", "name": "공통 훈련카드", "position": null, "stat": null, "dropRate": 0.04 }
+  ],
+  "growth": {
+    "UR": { "statCap": 5, "goldPerPoint": 500 },
+    "SSR": { "statCap": 8, "goldPerPoint": 250 },
+    "SR": { "statCap": 11, "goldPerPoint": 150 },
+    "R": { "statCap": 13, "goldPerPoint": 100 },
+    "N": { "statCap": 15, "goldPerPoint": 60 }
+  }
+}

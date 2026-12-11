@@ -1,0 +1,1358 @@
+[
+  {
+    "id": "N-01",
+    "name": "김민준",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "PIVO",
+    "stats": {
+      "SHO": 65,
+      "PAS": 49,
+      "DRI": 53,
+      "DEF": 43,
+      "PHY": 63,
+      "AGI": 51
+    },
+    "ovr": 58,
+    "keyStats": [
+      "SHO",
+      "PHY"
+    ],
+    "style": "정통 타깃형 스트라이커",
+    "passive": "P_POWER",
+    "ultimate": null,
+    "description": "고교 축구부 출신의 성실한 타깃형 공격수. 화려함은 없지만 박스 안에서 몸을 버티며 기회를 기다릴 줄 안다.",
+    "lore": null,
+    "backstory": "고교 축구부에서 주전 경쟁에 밀려 벤치를 지키던 선수. 입단 테스트에서 '한 번만 기회를 달라'며 끝까지 버틴 끈기로 합격했다."
+  },
+  {
+    "id": "N-02",
+    "name": "이주한",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "PIVO",
+    "stats": {
+      "SHO": 52,
+      "PAS": 48,
+      "DRI": 46,
+      "DEF": 58,
+      "PHY": 64,
+      "AGI": 48
+    },
+    "ovr": 54,
+    "keyStats": [
+      "PHY",
+      "DEF"
+    ],
+    "style": "성실한 전방 압박",
+    "passive": "P_PRESS",
+    "ultimate": null,
+    "description": "체력만큼은 자신 있는 대학 동아리 출신 공격수. 수비부터 열심히 하는 성실함으로 감독의 신뢰를 얻는다.",
+    "lore": null,
+    "backstory": "대학 풋살 동아리 회장 출신으로, 졸업 후 회사원이 되었지만 꿈을 포기하지 못하고 사표를 냈다. 전방부터 압박하는 성실함으로 감독의 눈에 들었다."
+  },
+  {
+    "id": "N-03",
+    "name": "박도현",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "PIVO",
+    "stats": {
+      "SHO": 64,
+      "PAS": 48,
+      "DRI": 54,
+      "DEF": 42,
+      "PHY": 52,
+      "AGI": 64
+    },
+    "ovr": 55,
+    "keyStats": [
+      "SHO",
+      "AGI"
+    ],
+    "style": "수비 뒷공간 침투형",
+    "passive": "P_HUNTER",
+    "ultimate": null,
+    "description": "육상부에서 풋살로 전향한 침투형 공격수. 기술은 아직 서툴지만 수비 뒷공간을 노리는 감각이 좋다.",
+    "lore": null,
+    "backstory": "고교 육상부 단거리 선수였다가 풋살의 재미에 빠져 전향했다. 기술은 서툴지만 수비 뒷공간으로 뛰어드는 타이밍만큼은 타고났다."
+  },
+  {
+    "id": "N-04",
+    "name": "최현우",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "PIVO",
+    "stats": {
+      "SHO": 55,
+      "PAS": 65,
+      "DRI": 61,
+      "DEF": 47,
+      "PHY": 53,
+      "AGI": 55
+    },
+    "ovr": 56,
+    "keyStats": [
+      "PAS",
+      "DRI"
+    ],
+    "style": "동료를 살리는 연계형",
+    "passive": "P_MOOD",
+    "ultimate": null,
+    "description": "동료를 먼저 챙기는 연계형 공격수. 조용한 성격이지만 공을 받으면 늘 더 좋은 위치의 동료를 찾는다.",
+    "lore": null,
+    "backstory": "동네 풋살 팀에서 늘 도움왕을 차지하던 선수. 자기 골보다 동료의 골에 더 크게 기뻐해 팀원 모두가 그를 좋아한다."
+  },
+  {
+    "id": "N-05",
+    "name": "정태양",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "PIVO",
+    "stats": {
+      "SHO": 67,
+      "PAS": 53,
+      "DRI": 65,
+      "DEF": 43,
+      "PHY": 57,
+      "AGI": 59
+    },
+    "ovr": 60,
+    "keyStats": [
+      "SHO",
+      "DRI"
+    ],
+    "style": "개인 돌파 후 슈팅",
+    "passive": "P_BREAKTHROUGH",
+    "ultimate": null,
+    "description": "자신감 하나로 입단 테스트를 통과한 공격수. 무모해 보일 만큼 과감하게 돌파한 뒤 슈팅을 시도한다.",
+    "lore": null,
+    "backstory": "지방 소도시에서 '언젠가 큰 무대에 서겠다'며 혼자 상경해 입단 테스트를 봤다. 자신감은 팀 내 최고지만 그만큼 실수도 많다."
+  },
+  {
+    "id": "N-06",
+    "name": "한시우",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "PIVO",
+    "stats": {
+      "SHO": 53,
+      "PAS": 51,
+      "DRI": 63,
+      "DEF": 41,
+      "PHY": 49,
+      "AGI": 61
+    },
+    "ovr": 53,
+    "keyStats": [
+      "DRI",
+      "AGI"
+    ],
+    "style": "발재간 좋은 기술형",
+    "passive": "P_FIRST_TOUCH",
+    "ultimate": null,
+    "description": "길거리 프리스타일로 기술을 익힌 막내 공격수. 발재간은 좋지만 몸싸움은 아직 피하고 싶어 한다.",
+    "lore": null,
+    "backstory": "프리스타일 영상을 보며 독학으로 기술을 익힌 팀의 막내. 몸싸움은 아직 무섭지만, 공을 다루는 감각은 선배들도 인정한다."
+  },
+  {
+    "id": "N-07",
+    "name": "오승민",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "PIVO",
+    "stats": {
+      "SHO": 60,
+      "PAS": 46,
+      "DRI": 46,
+      "DEF": 54,
+      "PHY": 70,
+      "AGI": 40
+    },
+    "ovr": 57,
+    "keyStats": [
+      "PHY",
+      "SHO"
+    ],
+    "style": "느리지만 힘이 좋은 거구",
+    "passive": "P_POWER",
+    "ultimate": null,
+    "description": "택배 일로 다져진 체력과 힘을 가진 거구 공격수. 느리지만 한 번 자리를 잡으면 쉽게 밀리지 않는다.",
+    "lore": null,
+    "backstory": "택배 기사로 일하며 퇴근 후 풋살을 해 온 거구의 공격수. 무거운 짐을 나르며 기른 힘으로 수비수를 버텨 낸다."
+  },
+  {
+    "id": "N-08",
+    "name": "강우진",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "PIVO",
+    "stats": {
+      "SHO": 65,
+      "PAS": 63,
+      "DRI": 57,
+      "DEF": 53,
+      "PHY": 63,
+      "AGI": 55
+    },
+    "ovr": 61,
+    "keyStats": [
+      "SHO",
+      "PAS",
+      "PHY"
+    ],
+    "style": "무난한 밸런스형 공격수",
+    "passive": "P_DEADLOCK",
+    "ultimate": null,
+    "description": "어느 자리에 세워도 제 몫을 하는 무난한 공격수. 특별한 무기는 없지만 실수가 적어 팀의 기본기를 받쳐준다.",
+    "lore": null,
+    "backstory": "어느 팀에서나 '있으면 든든한 선수'로 불려 온 무난한 공격수. 특별히 잘하는 것은 없지만 못하는 것도 없다."
+  },
+  {
+    "id": "N-09",
+    "name": "윤재민",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "PIVO",
+    "stats": {
+      "SHO": 71,
+      "PAS": 49,
+      "DRI": 55,
+      "DEF": 43,
+      "PHY": 57,
+      "AGI": 61
+    },
+    "ovr": 59,
+    "keyStats": [
+      "SHO",
+      "AGI"
+    ],
+    "style": "박스 안 위치 선정이 좋은 골잡이",
+    "passive": "P_1V1_FINISH",
+    "ultimate": null,
+    "description": "조기축구회 득점왕 출신 골잡이. 골 냄새를 맡는 위치 선정만큼은 프로 못지않다.",
+    "lore": null,
+    "backstory": "지역 조기축구회에서 3년 연속 득점왕을 차지한 직장인 골잡이. 노련한 아저씨들 틈에서 단련된 위치 선정이 무기다."
+  },
+  {
+    "id": "N-10",
+    "name": "서준혁",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "PIVO",
+    "stats": {
+      "SHO": 50,
+      "PAS": 46,
+      "DRI": 48,
+      "DEF": 48,
+      "PHY": 60,
+      "AGI": 58
+    },
+    "ovr": 52,
+    "keyStats": [
+      "PHY",
+      "AGI"
+    ],
+    "style": "많이 뛰는 활동량형",
+    "passive": "P_STAMINA",
+    "ultimate": null,
+    "description": "지칠 줄 모르는 활동량의 공격수. 경기 내내 뛰어다니며 상대 수비를 괴롭힌다.",
+    "lore": null,
+    "backstory": "하루도 빠짐없이 새벽 달리기를 하는 체력광. 경기 내내 뛰어다니며 상대 수비를 지치게 만드는 것이 그의 역할이다."
+  },
+  {
+    "id": "N-11",
+    "name": "임건우",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "PIVO",
+    "stats": {
+      "SHO": 59,
+      "PAS": 45,
+      "DRI": 45,
+      "DEF": 51,
+      "PHY": 61,
+      "AGI": 47
+    },
+    "ovr": 54,
+    "keyStats": [
+      "PHY",
+      "SHO"
+    ],
+    "style": "헤더에 강한 공중전형",
+    "passive": "P_AERIAL",
+    "ultimate": null,
+    "description": "배구부 출신으로 헤더에 강한 공격수. 공중볼 경합만큼은 팀 내 누구에게도 지지 않으려 한다.",
+    "lore": null,
+    "backstory": "고교 배구부 출신으로 점프와 헤더에 자신이 있다. 공중볼 경합에서 지면 그날 밤 잠을 못 잘 만큼 승부욕이 강하다."
+  },
+  {
+    "id": "N-12",
+    "name": "조하람",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "PIVO",
+    "stats": {
+      "SHO": 52,
+      "PAS": 56,
+      "DRI": 60,
+      "DEF": 38,
+      "PHY": 44,
+      "AGI": 54
+    },
+    "ovr": 51,
+    "keyStats": [
+      "DRI",
+      "PAS"
+    ],
+    "style": "볼 터치가 좋은 테크닉 유망주",
+    "passive": "P_FAST_START",
+    "ultimate": null,
+    "description": "볼 터치가 좋은 테크닉 유망주. 아직 체격은 작지만 성장 가능성을 보고 영입되었다.",
+    "lore": null,
+    "backstory": "유소년 풋살 대회에서 눈에 띄어 영입된 최연소 유망주. 아직 체격은 작지만 볼 터치가 좋아 '미래의 에이스'로 불린다."
+  },
+  {
+    "id": "N-13",
+    "name": "문지후",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "PIVO",
+    "stats": {
+      "SHO": 51,
+      "PAS": 53,
+      "DRI": 43,
+      "DEF": 55,
+      "PHY": 51,
+      "AGI": 43
+    },
+    "ovr": 50,
+    "keyStats": [
+      "DEF",
+      "PAS"
+    ],
+    "style": "수비 가담이 많은 헌신형",
+    "passive": "P_LAST_LINE",
+    "ultimate": null,
+    "description": "공격수지만 수비 가담을 마다하지 않는 헌신형 선수. 팀을 위한 궂은일을 먼저 찾아서 한다.",
+    "lore": null,
+    "backstory": "공격수로 입단했지만 수비 가담이 너무 좋아 감독이 포지션을 고민하게 만든 선수. 팀을 위한 궂은일을 먼저 찾아서 한다."
+  },
+  {
+    "id": "N-14",
+    "name": "김서연",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 53,
+      "PAS": 55,
+      "DRI": 65,
+      "DEF": 43,
+      "PHY": 47,
+      "AGI": 63
+    },
+    "ovr": 57,
+    "keyStats": [
+      "DRI",
+      "AGI"
+    ],
+    "style": "빠른 발과 드리블의 측면 돌파형",
+    "passive": "P_ACCEL",
+    "ultimate": null,
+    "description": "빠른 발을 가진 측면 돌파형 윙어. 공을 잡으면 일단 앞으로 치고 나가는 과감함이 장점이다.",
+    "lore": null,
+    "backstory": "동호회 리그에서 '측면의 폭주 기관차'로 불리던 윙어. 공을 잡으면 일단 앞으로 치고 나간다."
+  },
+  {
+    "id": "N-15",
+    "name": "박하은",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 49,
+      "PAS": 63,
+      "DRI": 59,
+      "DEF": 45,
+      "PHY": 45,
+      "AGI": 55
+    },
+    "ovr": 55,
+    "keyStats": [
+      "PAS",
+      "DRI"
+    ],
+    "style": "짧은 패스로 풀어가는 연계형",
+    "passive": "P_BUILDUP",
+    "ultimate": null,
+    "description": "짧은 패스로 경기를 풀어가는 연계형 윙어. 차분한 성격으로 동료들과의 호흡을 중시한다.",
+    "lore": null,
+    "backstory": "대학 동아리 시절 전술 노트를 직접 만들던 공부벌레 윙어. 동료들과의 호흡을 무엇보다 중시한다."
+  },
+  {
+    "id": "N-16",
+    "name": "이수민",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 59,
+      "PAS": 47,
+      "DRI": 55,
+      "DEF": 39,
+      "PHY": 47,
+      "AGI": 65
+    },
+    "ovr": 54,
+    "keyStats": [
+      "AGI",
+      "SHO"
+    ],
+    "style": "스피드로 뛰어들어 마무리",
+    "passive": "P_HUNTER",
+    "ultimate": null,
+    "description": "단거리 육상 선수 출신 윙어. 스피드로 수비를 따돌린 뒤 과감하게 마무리를 노린다.",
+    "lore": null,
+    "backstory": "체육교육과에 다니며 풋살을 병행하는 학생 선수로, 스피드 하나로 입단 테스트를 통과했다. 슈팅 정확도를 높이는 것이 올해 목표다."
+  },
+  {
+    "id": "N-17",
+    "name": "최유진",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 47,
+      "PAS": 53,
+      "DRI": 51,
+      "DEF": 61,
+      "PHY": 59,
+      "AGI": 53
+    },
+    "ovr": 52,
+    "keyStats": [
+      "DEF",
+      "PHY"
+    ],
+    "style": "수비 가담이 좋은 투웨이",
+    "passive": "P_LAST_LINE",
+    "ultimate": null,
+    "description": "수비 가담이 좋은 성실한 투웨이 윙어. 눈에 띄지 않아도 팀의 균형을 묵묵히 지킨다.",
+    "lore": null,
+    "backstory": "간호사로 일하다 선수의 꿈을 이루기 위해 입단한 윙어. 눈에 띄지 않아도 팀의 균형을 묵묵히 지킨다."
+  },
+  {
+    "id": "N-18",
+    "name": "정다은",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 52,
+      "PAS": 66,
+      "DRI": 56,
+      "DEF": 46,
+      "PHY": 48,
+      "AGI": 62
+    },
+    "ovr": 56,
+    "keyStats": [
+      "PAS",
+      "AGI"
+    ],
+    "style": "정확한 크로스",
+    "passive": "P_DEADBALL",
+    "ultimate": null,
+    "description": "정확한 크로스가 장기인 윙어. 연습벌레로 소문나 있으며 매일 크로스 연습을 빠뜨리지 않는다.",
+    "lore": null,
+    "backstory": "매일 크로스 100개를 차야 잠드는 연습벌레. 동네 풋살장 관리인으로 일하며 남는 시간을 모두 훈련에 쏟았다."
+  },
+  {
+    "id": "N-19",
+    "name": "한예린",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 63,
+      "PAS": 53,
+      "DRI": 67,
+      "DEF": 43,
+      "PHY": 51,
+      "AGI": 59
+    },
+    "ovr": 59,
+    "keyStats": [
+      "DRI",
+      "SHO"
+    ],
+    "style": "안쪽으로 파고드는 컷인 슈팅",
+    "passive": "P_COMEBACK",
+    "ultimate": null,
+    "description": "측면에서 안쪽으로 파고드는 컷인 슈팅을 좋아하는 윙어. 골을 넣으면 세리머니가 유독 화려하다.",
+    "lore": null,
+    "backstory": "댄스 동아리 출신으로, 골을 넣으면 준비해 둔 세리머니를 꼭 선보이는 무대 체질의 윙어. 세리머니 완성도만큼은 프로급이다."
+  },
+  {
+    "id": "N-20",
+    "name": "오지민",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 48,
+      "PAS": 56,
+      "DRI": 58,
+      "DEF": 42,
+      "PHY": 44,
+      "AGI": 60
+    },
+    "ovr": 53,
+    "keyStats": [
+      "AGI",
+      "DRI",
+      "PAS"
+    ],
+    "style": "부지런한 볼 운반",
+    "passive": "P_FIRST_TOUCH",
+    "ultimate": null,
+    "description": "부지런히 공을 운반하는 윙어. 실수해도 금방 털어내는 긍정적인 성격이다.",
+    "lore": null,
+    "backstory": "카페 아르바이트를 하며 훈련비를 마련해 온 긍정적인 윙어. 부지런한 볼 운반으로 팀의 숨통을 틔운다."
+  },
+  {
+    "id": "N-21",
+    "name": "강민서",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 50,
+      "PAS": 44,
+      "DRI": 56,
+      "DEF": 46,
+      "PHY": 58,
+      "AGI": 50
+    },
+    "ovr": 51,
+    "keyStats": [
+      "PHY",
+      "DRI"
+    ],
+    "style": "몸싸움을 버티며 치고 나가는 파워 드리블",
+    "passive": "P_BREAKTHROUGH",
+    "ultimate": null,
+    "description": "몸싸움을 피하지 않는 파워 드리블 윙어. 넘어져도 다시 일어나 공을 향해 달려든다.",
+    "lore": null,
+    "backstory": "시골 농가에서 자라 힘이 좋은 파워 드리블 윙어. 넘어져도 다시 일어나 공을 향해 달려든다."
+  },
+  {
+    "id": "N-22",
+    "name": "윤가은",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 65,
+      "PAS": 63,
+      "DRI": 57,
+      "DEF": 45,
+      "PHY": 49,
+      "AGI": 55
+    },
+    "ovr": 58,
+    "keyStats": [
+      "SHO",
+      "PAS"
+    ],
+    "style": "중거리 슈팅이 좋은 윙어",
+    "passive": "P_FAST_START",
+    "ultimate": null,
+    "description": "중거리 슈팅이 좋은 윙어. 기회만 보이면 망설이지 않고 골문을 겨냥한다.",
+    "lore": null,
+    "backstory": "대학 시절 슈팅 연습만 하다 교수님께 혼난 일화가 유명한 윙어. 기회만 보이면 망설이지 않고 골문을 겨냥한다."
+  },
+  {
+    "id": "N-23",
+    "name": "서유나",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 43,
+      "PAS": 49,
+      "DRI": 51,
+      "DEF": 55,
+      "PHY": 45,
+      "AGI": 61
+    },
+    "ovr": 50,
+    "keyStats": [
+      "AGI",
+      "DEF"
+    ],
+    "style": "끈질긴 압박과 스틸",
+    "passive": "P_PRESS",
+    "ultimate": null,
+    "description": "끈질긴 압박과 스틸로 공을 빼앗는 윙어. 작은 체구지만 근성만큼은 누구보다 강하다.",
+    "lore": null,
+    "backstory": "늘 '너무 작다'는 말을 들었지만 끈질긴 압박으로 편견을 깬 윙어. 상대의 공을 빼앗을 때 가장 신이 난다."
+  },
+  {
+    "id": "N-24",
+    "name": "임채원",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 63,
+      "PAS": 55,
+      "DRI": 67,
+      "DEF": 45,
+      "PHY": 51,
+      "AGI": 65
+    },
+    "ovr": 60,
+    "keyStats": [
+      "DRI",
+      "AGI",
+      "SHO"
+    ],
+    "style": "과감한 1:1 돌파",
+    "passive": "P_BREAKTHROUGH",
+    "ultimate": null,
+    "description": "1:1 돌파를 즐기는 과감한 윙어. 실패를 두려워하지 않는 도전 정신으로 팀에 활력을 불어넣는다.",
+    "lore": null,
+    "backstory": "실패해도 다음에 또 시도하는 도전 정신의 윙어. 과감한 1:1 돌파로 팀에 활력을 불어넣는다."
+  },
+  {
+    "id": "N-25",
+    "name": "조은서",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 45,
+      "PAS": 61,
+      "DRI": 53,
+      "DEF": 57,
+      "PHY": 51,
+      "AGI": 51
+    },
+    "ovr": 53,
+    "keyStats": [
+      "PAS",
+      "DEF"
+    ],
+    "style": "실수가 적은 안정형",
+    "passive": "P_TEMPO",
+    "ultimate": null,
+    "description": "실수가 적은 안정형 윙어. 화려하진 않지만 감독이 믿고 내보낼 수 있는 선수다.",
+    "lore": null,
+    "backstory": "은행원 출신의 꼼꼼한 윙어로, 실수가 적어 감독이 믿고 내보낸다. 경기 기록을 표로 정리하는 취미가 있다."
+  },
+  {
+    "id": "N-26",
+    "name": "문예진",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 51,
+      "PAS": 51,
+      "DRI": 55,
+      "DEF": 51,
+      "PHY": 61,
+      "AGI": 65
+    },
+    "ovr": 55,
+    "keyStats": [
+      "AGI",
+      "PHY"
+    ],
+    "style": "지치지 않는 활동량",
+    "passive": "P_STAMINA",
+    "ultimate": null,
+    "description": "마라톤 동호회 출신으로 지치지 않는 활동량을 가진 윙어. 경기 막판에도 첫 휘슬 때처럼 뛴다.",
+    "lore": null,
+    "backstory": "마라톤 동호회에서 풀코스를 여러 번 완주한 체력파 윙어. 경기 막판에도 첫 휘슬 때처럼 뛴다."
+  },
+  {
+    "id": "N-27",
+    "name": "김라온",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 57,
+      "PAS": 67,
+      "DRI": 69,
+      "DEF": 49,
+      "PHY": 49,
+      "AGI": 61
+    },
+    "ovr": 61,
+    "keyStats": [
+      "DRI",
+      "PAS"
+    ],
+    "style": "측면 플레이메이커",
+    "passive": "P_MOOD",
+    "ultimate": null,
+    "description": "측면에서 경기를 조율하는 플레이메이커형 윙어. 넓은 시야로 동료의 움직임을 먼저 읽는다.",
+    "lore": null,
+    "backstory": "대학 풋살 리그 도움 1위 출신의 측면 플레이메이커. 경기가 끝나면 동료들의 플레이를 칭찬하느라 가장 바쁘다."
+  },
+  {
+    "id": "N-28",
+    "name": "박시온",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 60,
+      "PAS": 46,
+      "DRI": 52,
+      "DEF": 44,
+      "PHY": 56,
+      "AGI": 52
+    },
+    "ovr": 52,
+    "keyStats": [
+      "SHO",
+      "PHY"
+    ],
+    "style": "힘 있는 슈팅의 측면 공격수",
+    "passive": "P_COMEBACK",
+    "ultimate": null,
+    "description": "힘 있는 슈팅을 가진 측면 공격수. 투박하지만 한 방이 있는 선수다.",
+    "lore": null,
+    "backstory": "건설 현장에서 일하며 다진 하체 힘이 슈팅에 실리는 측면 공격수. 투박하지만 한 방이 있다."
+  },
+  {
+    "id": "N-29",
+    "name": "이다현",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 49,
+      "PAS": 57,
+      "DRI": 55,
+      "DEF": 45,
+      "PHY": 43,
+      "AGI": 65
+    },
+    "ovr": 54,
+    "keyStats": [
+      "AGI",
+      "PAS"
+    ],
+    "style": "빠른 판단의 측면 연계",
+    "passive": "P_TEMPO",
+    "ultimate": null,
+    "description": "판단이 빠른 측면 연계형 윙어. 공을 오래 끌지 않고 빠르게 동료에게 연결한다.",
+    "lore": null,
+    "backstory": "e스포츠 선수를 준비하다 풋살로 진로를 바꾼 윙어. 빠른 상황 판단은 게임에서 익혔다고 말한다."
+  },
+  {
+    "id": "N-30",
+    "name": "최나윤",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "FIXO",
+    "stats": {
+      "SHO": 46,
+      "PAS": 64,
+      "DRI": 52,
+      "DEF": 60,
+      "PHY": 50,
+      "AGI": 50
+    },
+    "ovr": 56,
+    "keyStats": [
+      "PAS",
+      "DEF"
+    ],
+    "style": "후방 빌드업 담당",
+    "passive": "P_BUILDUP",
+    "ultimate": null,
+    "description": "후방 빌드업을 담당하는 수비수. 침착하게 공을 돌리며 공격의 첫 패스를 책임진다.",
+    "lore": null,
+    "backstory": "교사로 일하다 늦깎이로 입단한 빌드업 수비수. 학생들에게 부끄럽지 않은 선수가 되는 것이 목표다."
+  },
+  {
+    "id": "N-31",
+    "name": "정우겸",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "FIXO",
+    "stats": {
+      "SHO": 45,
+      "PAS": 53,
+      "DRI": 47,
+      "DEF": 67,
+      "PHY": 63,
+      "AGI": 49
+    },
+    "ovr": 58,
+    "keyStats": [
+      "DEF",
+      "PHY"
+    ],
+    "style": "정통 대인 수비수",
+    "passive": "P_MARKER",
+    "ultimate": null,
+    "description": "정통 대인 수비수. 한 번 맡은 공격수는 끝까지 따라붙는 집요함이 있다.",
+    "lore": null,
+    "backstory": "군 복무 중 부대 풋살 대회에서 우승하며 본격적으로 선수의 길을 걷게 된 대인 수비수. 한 번 맡은 공격수는 끝까지 따라붙는다."
+  },
+  {
+    "id": "N-32",
+    "name": "한지훈",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "FIXO",
+    "stats": {
+      "SHO": 44,
+      "PAS": 50,
+      "DRI": 48,
+      "DEF": 62,
+      "PHY": 52,
+      "AGI": 58
+    },
+    "ovr": 54,
+    "keyStats": [
+      "DEF",
+      "AGI"
+    ],
+    "style": "빠른 커버 플레이",
+    "passive": "P_LAST_LINE",
+    "ultimate": null,
+    "description": "빠른 발로 커버 플레이를 하는 수비수. 동료의 실수를 메우는 데 익숙하다.",
+    "lore": null,
+    "backstory": "형제 많은 집의 맏이라 누군가를 챙기는 데 익숙한 커버 수비수. 동료의 실수를 메우는 일을 당연하게 여긴다."
+  },
+  {
+    "id": "N-33",
+    "name": "오민재",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "FIXO",
+    "stats": {
+      "SHO": 45,
+      "PAS": 45,
+      "DRI": 41,
+      "DEF": 57,
+      "PHY": 65,
+      "AGI": 41
+    },
+    "ovr": 52,
+    "keyStats": [
+      "PHY",
+      "DEF"
+    ],
+    "style": "몸싸움에 강한 수비수",
+    "passive": "P_POWER",
+    "ultimate": null,
+    "description": "몸싸움에 강한 수비수. 체육관에서 살다시피 하는 웨이트 트레이닝 마니아다.",
+    "lore": null,
+    "backstory": "헬스장 트레이너로 일하다 입단한 웨이트 트레이닝 마니아. 몸싸움에서 밀린 날엔 훈련량을 두 배로 늘린다."
+  },
+  {
+    "id": "N-34",
+    "name": "강현석",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "FIXO",
+    "stats": {
+      "SHO": 57,
+      "PAS": 61,
+      "DRI": 53,
+      "DEF": 55,
+      "PHY": 51,
+      "AGI": 47
+    },
+    "ovr": 55,
+    "keyStats": [
+      "PAS",
+      "SHO"
+    ],
+    "style": "공격 가담이 좋은 픽소",
+    "passive": "P_DEADBALL",
+    "ultimate": null,
+    "description": "공격 가담을 좋아하는 수비수. 후방에서 올라와 동료와 패스를 주고받으며 기회를 엿본다.",
+    "lore": null,
+    "backstory": "원래 공격수였다가 수비로 내려온 선수. 기회만 되면 앞으로 올라가 감독의 애를 태운다."
+  },
+  {
+    "id": "N-35",
+    "name": "윤도윤",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "FIXO",
+    "stats": {
+      "SHO": 48,
+      "PAS": 62,
+      "DRI": 52,
+      "DEF": 64,
+      "PHY": 62,
+      "AGI": 50
+    },
+    "ovr": 60,
+    "keyStats": [
+      "DEF",
+      "PAS",
+      "PHY"
+    ],
+    "style": "수비 라인을 정리하는 리더형",
+    "passive": "P_RALLY",
+    "ultimate": null,
+    "description": "수비 라인을 정리하는 리더형 수비수. 목소리가 커서 경기 중에도 동료들에게 위치를 끊임없이 알려준다.",
+    "lore": null,
+    "backstory": "학창 시절 반장과 학생회장을 도맡았던 리더형 수비수. 지금은 수비 라인의 반장 노릇을 한다."
+  },
+  {
+    "id": "N-36",
+    "name": "서강빈",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "FIXO",
+    "stats": {
+      "SHO": 44,
+      "PAS": 52,
+      "DRI": 56,
+      "DEF": 58,
+      "PHY": 48,
+      "AGI": 46
+    },
+    "ovr": 53,
+    "keyStats": [
+      "DEF",
+      "DRI"
+    ],
+    "style": "드리블로 압박을 벗어나는 수비수",
+    "passive": "P_STAMINA",
+    "ultimate": null,
+    "description": "드리블로 압박을 벗어나는 수비수. 위기에서도 당황하지 않는 대담함이 있다.",
+    "lore": null,
+    "backstory": "스카이다이빙이 취미인 대담한 수비수. 압박을 받으면 오히려 드리블로 벗어나려 한다."
+  },
+  {
+    "id": "N-37",
+    "name": "임규한",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "FIXO",
+    "stats": {
+      "SHO": 45,
+      "PAS": 57,
+      "DRI": 55,
+      "DEF": 51,
+      "PHY": 45,
+      "AGI": 47
+    },
+    "ovr": 51,
+    "keyStats": [
+      "PAS",
+      "DRI"
+    ],
+    "style": "공을 직접 몰고 올라가는 볼 운반형",
+    "passive": "P_TEMPO",
+    "ultimate": null,
+    "description": "공을 직접 몰고 올라가는 볼 운반형 수비수. 공격 전환 상황에서 과감한 전진을 보여준다.",
+    "lore": null,
+    "backstory": "대학 시절 미드필더로 뛰던 경험 덕에 공격 전환에 강한 볼 운반형 수비수. 공을 잡으면 직접 몰고 올라간다."
+  },
+  {
+    "id": "N-38",
+    "name": "조현빈",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "FIXO",
+    "stats": {
+      "SHO": 44,
+      "PAS": 50,
+      "DRI": 46,
+      "DEF": 68,
+      "PHY": 60,
+      "AGI": 52
+    },
+    "ovr": 57,
+    "keyStats": [
+      "DEF",
+      "PHY"
+    ],
+    "style": "태클이 정확한 수비 전문",
+    "passive": "P_WALL",
+    "ultimate": null,
+    "description": "태클이 정확한 수비 전문가. 깔끔한 태클 하나로 경기 흐름을 바꾸는 걸 좋아한다.",
+    "lore": null,
+    "backstory": "깔끔한 태클 하나로 경기 흐름을 바꾸는 순간을 가장 좋아하는 수비 전문가. 축구 게임에서도 늘 수비수만 고른다."
+  },
+  {
+    "id": "N-39",
+    "name": "문태오",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "FIXO",
+    "stats": {
+      "SHO": 44,
+      "PAS": 44,
+      "DRI": 46,
+      "DEF": 52,
+      "PHY": 56,
+      "AGI": 54
+    },
+    "ovr": 50,
+    "keyStats": [
+      "PHY",
+      "AGI"
+    ],
+    "style": "적극적인 전진 압박",
+    "passive": "P_PRESS",
+    "ultimate": null,
+    "description": "적극적으로 전진해 압박하는 수비수. 너무 앞서 나가 감독에게 잔소리를 듣기도 한다.",
+    "lore": null,
+    "backstory": "의욕이 넘쳐 너무 앞으로 나가는 전진 압박형 수비수. 감독에게 잔소리를 듣는 횟수만큼은 팀 내 1위다."
+  },
+  {
+    "id": "N-40",
+    "name": "김주원",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "ALA",
+    "stats": {
+      "SHO": 51,
+      "PAS": 53,
+      "DRI": 61,
+      "DEF": 59,
+      "PHY": 53,
+      "AGI": 55
+    },
+    "ovr": 56,
+    "keyStats": [
+      "DRI",
+      "DEF"
+    ],
+    "style": "공수 균형형",
+    "passive": "P_RALLY",
+    "ultimate": null,
+    "description": "공수 균형이 좋은 윙어. 수비수 출신이라 측면 수비 가담에도 능숙하다.",
+    "lore": null,
+    "backstory": "수비수로 시작해 윙어로 변신한 선수. 어느 쪽이든 팀이 필요한 곳에 서겠다는 마음가짐을 지녔다."
+  },
+  {
+    "id": "N-41",
+    "name": "박건희",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "GK",
+    "stats": {
+      "SHO": 40,
+      "PAS": 50,
+      "DRI": 44,
+      "DEF": 60,
+      "PHY": 54,
+      "AGI": 64
+    },
+    "ovr": 57,
+    "keyStats": [
+      "AGI",
+      "DEF"
+    ],
+    "style": "반응이 빠른 기본형 골키퍼",
+    "passive": "P_REFLEX",
+    "ultimate": null,
+    "description": "반응이 빠른 기본형 골키퍼. 아직 경험은 부족하지만 선방 하나하나에 최선을 다한다.",
+    "lore": null,
+    "backstory": "반응 속도 테스트에서 팀 최고 기록을 내 영입된 신인 골키퍼. 경험은 부족하지만 선방 하나하나에 최선을 다한다."
+  },
+  {
+    "id": "N-42",
+    "name": "이도겸",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "GK",
+    "stats": {
+      "SHO": 42,
+      "PAS": 48,
+      "DRI": 42,
+      "DEF": 60,
+      "PHY": 66,
+      "AGI": 56
+    },
+    "ovr": 55,
+    "keyStats": [
+      "PHY",
+      "DEF"
+    ],
+    "style": "공중볼에 강한 골키퍼",
+    "passive": "P_AERIAL",
+    "ultimate": null,
+    "description": "공중볼에 강한 장신 골키퍼. 크로스 상황에서 과감하게 뛰어나와 공을 잡아낸다.",
+    "lore": null,
+    "backstory": "키가 커서 어릴 때부터 골키퍼를 도맡아 온 장신 수문장. 크로스 상황에서 과감하게 뛰어나와 공을 잡아 낸다."
+  },
+  {
+    "id": "N-43",
+    "name": "최민결",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "GK",
+    "stats": {
+      "SHO": 44,
+      "PAS": 58,
+      "DRI": 48,
+      "DEF": 48,
+      "PHY": 46,
+      "AGI": 56
+    },
+    "ovr": 53,
+    "keyStats": [
+      "PAS",
+      "AGI"
+    ],
+    "style": "발밑이 좋은 빌드업형",
+    "passive": "P_TEMPO",
+    "ultimate": null,
+    "description": "발밑이 좋은 빌드업형 골키퍼. 필드 플레이어 출신이라 패스에 자신이 있다.",
+    "lore": null,
+    "backstory": "필드 플레이어로 뛰다 골키퍼로 전향한 선수로, 발밑이 좋아 빌드업에 자신이 있다. 공을 잡으면 일단 동료부터 찾는다."
+  },
+  {
+    "id": "N-44",
+    "name": "정하준",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "GK",
+    "stats": {
+      "SHO": 42,
+      "PAS": 50,
+      "DRI": 48,
+      "DEF": 54,
+      "PHY": 60,
+      "AGI": 70
+    },
+    "ovr": 60,
+    "keyStats": [
+      "AGI",
+      "PHY"
+    ],
+    "style": "순간 반사신경이 좋은 골키퍼",
+    "passive": "P_REFLEX",
+    "ultimate": null,
+    "description": "순간 반사신경이 좋은 골키퍼. 근거리 슈팅에 놀라울 만큼 빠르게 반응한다.",
+    "lore": null,
+    "backstory": "반사신경을 기르려고 매일 테니스공 받기 훈련을 하는 골키퍼. 근거리 슈팅에 놀라울 만큼 빠르게 반응한다."
+  },
+  {
+    "id": "N-45",
+    "name": "한승우",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "GK",
+    "stats": {
+      "SHO": 39,
+      "PAS": 53,
+      "DRI": 41,
+      "DEF": 57,
+      "PHY": 49,
+      "AGI": 51
+    },
+    "ovr": 51,
+    "keyStats": [
+      "DEF",
+      "PAS"
+    ],
+    "style": "위치 선정이 좋은 안정형",
+    "passive": "P_MIND_GAME",
+    "ultimate": null,
+    "description": "위치 선정이 좋은 안정형 골키퍼. 화려한 선방보다 실점하지 않는 자리를 먼저 찾는다.",
+    "lore": null,
+    "backstory": "경기 전날 상대 팀 영상을 보며 위치를 미리 그려 두는 안정형 골키퍼. 화려한 선방보다 실점하지 않는 자리를 먼저 찾는다."
+  },
+  {
+    "id": "N-46",
+    "name": "오준서",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "GK",
+    "stats": {
+      "SHO": 42,
+      "PAS": 48,
+      "DRI": 54,
+      "DEF": 46,
+      "PHY": 44,
+      "AGI": 60
+    },
+    "ovr": 52,
+    "keyStats": [
+      "AGI",
+      "DRI"
+    ],
+    "style": "전진해서 공을 처리하는 스위퍼형",
+    "passive": "P_LAUNCHER",
+    "ultimate": null,
+    "description": "골문을 비우고 전진하는 걸 두려워하지 않는 스위퍼형 골키퍼. 수비 뒷공간을 넓게 커버한다.",
+    "lore": null,
+    "backstory": "골문을 비우고 전진하는 걸 두려워하지 않는 골키퍼. 무모하다는 소리를 듣지만, 그 덕에 막아 낸 역습도 많다."
+  },
+  {
+    "id": "N-47",
+    "name": "강지온",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "GK",
+    "stats": {
+      "SHO": 43,
+      "PAS": 49,
+      "DRI": 45,
+      "DEF": 55,
+      "PHY": 65,
+      "AGI": 63
+    },
+    "ovr": 58,
+    "keyStats": [
+      "PHY",
+      "AGI"
+    ],
+    "style": "몸을 아끼지 않는 다이빙",
+    "passive": "P_LATE_SAVE",
+    "ultimate": null,
+    "description": "몸을 아끼지 않는 다이빙의 골키퍼. 경기마다 유니폼이 가장 먼저 더러워진다.",
+    "lore": null,
+    "backstory": "경기마다 유니폼이 가장 먼저 더러워지는 다이빙의 골키퍼. 세탁 담당 직원과 팀에서 가장 친하다."
+  },
+  {
+    "id": "N-48",
+    "name": "윤시후",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "GK",
+    "stats": {
+      "SHO": 35,
+      "PAS": 43,
+      "DRI": 39,
+      "DEF": 51,
+      "PHY": 51,
+      "AGI": 55
+    },
+    "ovr": 50,
+    "keyStats": [
+      "AGI",
+      "DEF",
+      "PHY"
+    ],
+    "style": "꾸준하고 무난한 골키퍼",
+    "passive": "P_COMPOSURE",
+    "ultimate": null,
+    "description": "꾸준하고 무난한 골키퍼. 큰 실수 없이 골문을 지키는 성실함이 장점이다.",
+    "lore": null,
+    "backstory": "특별히 눈에 띄지 않지만, 그가 나오는 날엔 팀이 안정된다는 평을 듣는 골키퍼. 큰 실수 없이 골문을 지키는 성실함이 장점이다."
+  },
+  {
+    "id": "N-49",
+    "name": "서태민",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "FIXO",
+    "stats": {
+      "SHO": 50,
+      "PAS": 64,
+      "DRI": 52,
+      "DEF": 64,
+      "PHY": 58,
+      "AGI": 46
+    },
+    "ovr": 59,
+    "keyStats": [
+      "PAS",
+      "DEF"
+    ],
+    "style": "침착한 볼 배급",
+    "passive": "P_HOLD_LEAD",
+    "ultimate": null,
+    "description": "침착한 볼 배급이 장점인 수비수. 서두르지 않고 가장 안전한 패스를 고른다.",
+    "lore": null,
+    "backstory": "바둑을 두는 아버지 옆에서 자라 신중한 성격을 지닌 수비수. 서두르지 않고 가장 안전한 패스를 고른다."
+  },
+  {
+    "id": "N-50",
+    "name": "임재윤",
+    "motif": null,
+    "regions": [],
+    "rarity": "N",
+    "position": "FIXO",
+    "stats": {
+      "SHO": 45,
+      "PAS": 49,
+      "DRI": 47,
+      "DEF": 61,
+      "PHY": 59,
+      "AGI": 57
+    },
+    "ovr": 54,
+    "keyStats": [
+      "DEF",
+      "PHY",
+      "AGI"
+    ],
+    "style": "꾸준한 커버와 수비 집중력",
+    "passive": "P_WALL",
+    "ultimate": null,
+    "description": "꾸준한 커버와 집중력을 가진 수비수. 기복이 적어 언제 투입해도 제 몫을 한다.",
+    "lore": null,
+    "backstory": "매일 같은 시간에 일어나 같은 순서로 훈련하는 규칙형 수비수. 기복이 적어 언제 투입해도 제 몫을 한다."
+  }
+]

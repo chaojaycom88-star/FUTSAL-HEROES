@@ -1,0 +1,1265 @@
+{
+  "conditions": {
+    "always": {
+      "name": "항상"
+    },
+    "opening": {
+      "name": "경기 시작 후 5분",
+      "minutes": 5
+    },
+    "late": {
+      "name": "경기 종료 전 5분",
+      "minutes": 5
+    },
+    "ahead": {
+      "name": "이기고 있을 때"
+    },
+    "behind": {
+      "name": "지고 있을 때"
+    },
+    "level": {
+      "name": "동점일 때"
+    },
+    "after_goal": {
+      "name": "득점 후 3분",
+      "minutes": 3
+    },
+    "after_concede": {
+      "name": "실점 후 3분",
+      "minutes": 3
+    },
+    "counter": {
+      "name": "역습 중"
+    },
+    "one_on_one": {
+      "name": "1:1 상황"
+    },
+    "set_piece": {
+      "name": "세트피스"
+    }
+  },
+  "targets": {
+    "self": "본인",
+    "team": "아군 전체(코트 위 5명)",
+    "opponents": "상대 전체",
+    "opponent_gk": "상대 골키퍼"
+  },
+  "rarityScale": {
+    "UR": 1.4,
+    "SSR": 1.2,
+    "SR": 1,
+    "R": 0.8,
+    "N": 0.6
+  },
+  "passives": [
+    {
+      "id": "P_CLUTCH",
+      "name": "해결사 본능",
+      "condition": "late",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 13
+          }
+        }
+      ],
+      "description": "경기 막판, 승부를 끝내야 할 순간에 슈팅이 날카로워진다."
+    },
+    {
+      "id": "P_COMEBACK",
+      "name": "역전의 집념",
+      "condition": "behind",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 3,
+            "DRI": 3
+          }
+        }
+      ],
+      "description": "지고 있을 때 포기하지 않고 더 과감하게 돌파하고 슈팅한다."
+    },
+    {
+      "id": "P_FAST_START",
+      "name": "기선 제압",
+      "condition": "opening",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 12,
+            "AGI": 12
+          }
+        }
+      ],
+      "description": "경기 시작 직후 폭발적인 움직임으로 상대의 기를 꺾는다."
+    },
+    {
+      "id": "P_1V1_FINISH",
+      "name": "1:1 결정력",
+      "condition": "one_on_one",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 11
+          }
+        }
+      ],
+      "description": "골키퍼와 마주한 순간 침착하게 마무리한다."
+    },
+    {
+      "id": "P_POWER",
+      "name": "강철 몸",
+      "condition": "always",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "PHY": 2
+          }
+        }
+      ],
+      "description": "단단한 몸으로 어떤 경합에서도 쉽게 밀리지 않는다."
+    },
+    {
+      "id": "P_ACCEL",
+      "name": "순간 가속",
+      "condition": "counter",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 6,
+            "DRI": 6
+          }
+        }
+      ],
+      "description": "역습 때 한 박자 빠른 가속으로 수비를 따돌린다."
+    },
+    {
+      "id": "P_BREAKTHROUGH",
+      "name": "1:1 돌파",
+      "condition": "one_on_one",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "DRI": 12
+          }
+        }
+      ],
+      "description": "수비수와 1:1로 마주하면 개인기로 벗겨낸다."
+    },
+    {
+      "id": "P_TEMPO",
+      "name": "템포 조율",
+      "condition": "ahead",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "PAS": 8
+          }
+        }
+      ],
+      "description": "앞서고 있을 때 여유 있게 공을 돌리며 경기 흐름을 쥔다."
+    },
+    {
+      "id": "P_DEADBALL",
+      "name": "데드볼 스페셜리스트",
+      "condition": "set_piece",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 8,
+            "PAS": 8
+          }
+        }
+      ],
+      "description": "프리킥과 코너킥에서 정교한 킥을 보여 준다."
+    },
+    {
+      "id": "P_PRESS",
+      "name": "전방 압박",
+      "condition": "opening",
+      "effects": [
+        {
+          "target": "opponents",
+          "stats": {
+            "PAS": -4
+          }
+        }
+      ],
+      "description": "경기 초반부터 강하게 압박해 상대의 패스 길을 좁힌다."
+    },
+    {
+      "id": "P_MOOD",
+      "name": "분위기 메이커",
+      "condition": "after_goal",
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "PAS": 2,
+            "DRI": 2
+          }
+        }
+      ],
+      "description": "골이 터지면 팀 전체의 흥을 끌어올려 연계가 매끄러워진다."
+    },
+    {
+      "id": "P_WALL",
+      "name": "철벽",
+      "condition": "always",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "DEF": 2
+          }
+        }
+      ],
+      "description": "흔들림 없는 수비 자세로 언제나 안정적이다."
+    },
+    {
+      "id": "P_MARKER",
+      "name": "대인 방어",
+      "condition": "one_on_one",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "DEF": 11
+          }
+        }
+      ],
+      "description": "1:1 수비에서 상대 공격수를 끝까지 따라붙는다."
+    },
+    {
+      "id": "P_HOLD_LEAD",
+      "name": "리드 사수",
+      "condition": "ahead",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "DEF": 3,
+            "PHY": 3
+          }
+        }
+      ],
+      "description": "앞서고 있을 때 더 단단하게 골문 앞을 지킨다."
+    },
+    {
+      "id": "P_BUILDUP",
+      "name": "빌드업",
+      "condition": "always",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "PAS": 2
+          }
+        }
+      ],
+      "description": "정확한 패스로 언제나 공격의 출발점이 된다."
+    },
+    {
+      "id": "P_LAST_LINE",
+      "name": "마지막 방어선",
+      "condition": "late",
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "DEF": 5
+          }
+        }
+      ],
+      "description": "경기 막판 동료들에게 끊임없이 지시해 팀 수비를 단단히 묶는다."
+    },
+    {
+      "id": "P_REFLEX",
+      "name": "반사신경",
+      "condition": "one_on_one",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 9
+          }
+        }
+      ],
+      "description": "1:1 근거리 슈팅에 본능적으로 반응한다."
+    },
+    {
+      "id": "P_AERIAL",
+      "name": "공중볼 장악",
+      "condition": "set_piece",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "PHY": 10,
+            "DEF": 10
+          }
+        }
+      ],
+      "description": "세트피스 상황의 공중볼을 몸으로 장악한다."
+    },
+    {
+      "id": "P_LATE_SAVE",
+      "name": "막판 집중",
+      "condition": "late",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 10
+          }
+        }
+      ],
+      "description": "경기 막판 집중력이 최고조에 달해 어떤 슈팅에도 반응한다."
+    },
+    {
+      "id": "P_MIND_GAME",
+      "name": "심리전",
+      "condition": "one_on_one",
+      "effects": [
+        {
+          "target": "opponents",
+          "stats": {
+            "SHO": -4
+          }
+        }
+      ],
+      "description": "1:1 상황에서 상대를 흔들어 슈팅을 망설이게 한다."
+    },
+    {
+      "id": "P_COMPOSURE",
+      "name": "평정심",
+      "condition": "after_concede",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 6,
+            "DEF": 6
+          }
+        }
+      ],
+      "description": "실점 직후에도 흔들리지 않고 곧바로 다음 슈팅에 대비한다."
+    },
+    {
+      "id": "P_RALLY",
+      "name": "반격의 신호",
+      "condition": "after_concede",
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "SHO": 2,
+            "PHY": 2
+          }
+        }
+      ],
+      "description": "실점하면 가장 먼저 동료들을 일으켜 세워 반격에 나선다."
+    },
+    {
+      "id": "P_STAMINA",
+      "name": "지치지 않는 체력",
+      "condition": "late",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 4,
+            "PAS": 4,
+            "DRI": 4,
+            "DEF": 4,
+            "PHY": 4,
+            "AGI": 4
+          }
+        }
+      ],
+      "description": "모두가 지치는 경기 막판에도 첫 휘슬 때처럼 뛴다."
+    },
+    {
+      "id": "P_DEADLOCK",
+      "name": "균형 깨기",
+      "condition": "level",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 4
+          }
+        }
+      ],
+      "description": "팽팽한 동점 상황에서 균형을 깨는 한 방을 노린다."
+    },
+    {
+      "id": "P_FIRST_TOUCH",
+      "name": "퍼스트 터치",
+      "condition": "always",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "DRI": 2
+          }
+        }
+      ],
+      "description": "어떤 공도 부드럽게 받아 다음 동작으로 이어 간다."
+    },
+    {
+      "id": "P_HUNTER",
+      "name": "사냥꾼",
+      "condition": "counter",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 7,
+            "AGI": 7
+          }
+        }
+      ],
+      "description": "역습 기회를 놓치지 않고 뒷공간으로 파고들어 마무리한다."
+    },
+    {
+      "id": "P_LAUNCHER",
+      "name": "역습의 시작",
+      "condition": "counter",
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "PAS": 6,
+            "AGI": 4
+          }
+        }
+      ],
+      "description": "공을 잡는 순간 빠른 판단과 정확한 배급으로 역습을 연다."
+    }
+  ],
+  "ultimates": [
+    {
+      "id": "U_UR-01",
+      "owner": "UR-01",
+      "name": "여의봉 일격",
+      "trigger": "behind",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 15,
+            "DRI": 10,
+            "PHY": 10
+          }
+        }
+      ],
+      "description": "지고 있을 때 제천대성의 혼이 깨어나, 여의봉처럼 수비를 꿰뚫는 돌파와 슈팅을 퍼붓는다."
+    },
+    {
+      "id": "U_UR-02",
+      "owner": "UR-02",
+      "name": "원탁의 맹세",
+      "trigger": "opening",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "PAS": 4,
+            "PHY": 4
+          }
+        },
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 6
+          }
+        }
+      ],
+      "description": "경기 시작과 함께 동료들을 원탁의 기사처럼 하나로 묶어 연계와 투지를 끌어올리고, 스스로는 성검 같은 슈팅을 겨눈다."
+    },
+    {
+      "id": "U_UR-03",
+      "owner": "UR-03",
+      "name": "날개 신발",
+      "trigger": "counter",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 15,
+            "DRI": 15
+          }
+        },
+        {
+          "target": "opponent_gk",
+          "stats": {
+            "AGI": -6
+          }
+        }
+      ],
+      "description": "역습이 시작되면 날개 신발을 신은 전령처럼 측면을 가르고, 상대 골키퍼의 반응을 잠재운다."
+    },
+    {
+      "id": "U_UR-04",
+      "owner": "UR-04",
+      "name": "생명수",
+      "trigger": "after_concede",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "PAS": 3,
+            "DRI": 3,
+            "PHY": 3
+          }
+        }
+      ],
+      "description": "실점으로 팀이 흔들릴 때, 저승에서 길어 온 생명수처럼 동료들을 다시 일으켜 세운다."
+    },
+    {
+      "id": "U_UR-05",
+      "owner": "UR-05",
+      "name": "용왕의 바다, 오딘의 눈",
+      "trigger": "ahead",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "DEF": 5,
+            "PAS": 4
+          }
+        },
+        {
+          "target": "opponents",
+          "stats": {
+            "PAS": -2
+          }
+        }
+      ],
+      "description": "앞서는 순간 바다를 다스리는 용왕의 위엄과 모든 것을 내다보는 오딘의 눈으로 경기를 장악한다. 팀은 단단해지고 상대의 패스 길은 좁아진다."
+    },
+    {
+      "id": "U_UR-06",
+      "owner": "UR-06",
+      "name": "묠니르",
+      "trigger": "one_on_one",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "DEF": 15,
+            "PHY": 15,
+            "SHO": 10
+          }
+        }
+      ],
+      "description": "1:1 경합에서 천둥신의 망치처럼 상대를 내리찍고, 이후 한동안 누구도 그를 밀어내지 못한다."
+    },
+    {
+      "id": "U_UR-07",
+      "owner": "UR-07",
+      "name": "괴물 사냥꾼의 손아귀",
+      "trigger": "after_concede",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 12,
+            "DEF": 12,
+            "PHY": 10
+          }
+        }
+      ],
+      "description": "실점 직후 그렌델의 팔을 뜯어낸 영웅처럼 골문을 움켜쥐어, 한동안 어떤 슈팅도 쉽게 허락하지 않는다."
+    },
+    {
+      "id": "U_UR-08",
+      "owner": "UR-08",
+      "name": "은빛 화살",
+      "trigger": "one_on_one",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 10,
+            "PAS": 10
+          }
+        },
+        {
+          "target": "opponents",
+          "stats": {
+            "SHO": -4
+          }
+        }
+      ],
+      "description": "1:1 순간 사냥감의 발끝을 읽는 여신의 눈으로 슈팅 코스를 막아서고, 막아낸 공을 화살 같은 패스로 되돌려 보낸다."
+    },
+    {
+      "id": "U_UR-09",
+      "owner": "UR-09",
+      "name": "학익진",
+      "trigger": "behind",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "DEF": 4,
+            "PAS": 4
+          }
+        },
+        {
+          "target": "opponents",
+          "stats": {
+            "DRI": -3
+          }
+        }
+      ],
+      "description": "열세에 몰렸을 때 학이 날개를 펼치듯 진형을 넓혀 상대의 돌파를 감싸고, 팀 전체의 수비와 전개를 끌어올린다."
+    },
+    {
+      "id": "U_UR-10",
+      "owner": "UR-10",
+      "name": "게 볼그",
+      "trigger": "late",
+      "duration": 4,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 20,
+            "PHY": 15,
+            "DRI": 10
+          }
+        }
+      ],
+      "description": "경기 막판 광전의 열기에 휩싸여 폭발하고, 마창처럼 골문을 꿰뚫는 슈팅을 날린다."
+    },
+    {
+      "id": "U_SSR-01",
+      "owner": "SSR-01",
+      "name": "트로이의 질주",
+      "trigger": "opening",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 12,
+            "AGI": 10,
+            "DRI": 8
+          }
+        }
+      ],
+      "description": "경기 시작과 동시에 트로이 최강의 전사처럼 수비 뒷공간을 파고들어, 단 한 번의 침투로 승부를 가르려 한다."
+    },
+    {
+      "id": "U_SSR-02",
+      "owner": "SSR-02",
+      "name": "용혈의 몸",
+      "trigger": "one_on_one",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "PHY": 15,
+            "SHO": 8
+          }
+        }
+      ],
+      "description": "용의 피로 단련된 몸처럼, 1:1 경합 이후 한동안 어떤 수비수와 부딪쳐도 흔들리지 않는다."
+    },
+    {
+      "id": "U_SSR-03",
+      "owner": "SSR-03",
+      "name": "박씨의 보은",
+      "trigger": "after_goal",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "PAS": 3,
+            "SHO": 3
+          }
+        }
+      ],
+      "description": "골이 터지면 박에서 보물이 쏟아지듯 동료 모두에게 기회가 돌아간다."
+    },
+    {
+      "id": "U_SSR-04",
+      "owner": "SSR-04",
+      "name": "오를레앙의 깃발",
+      "trigger": "behind",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "PHY": 3,
+            "AGI": 3
+          }
+        },
+        {
+          "target": "self",
+          "stats": {
+            "DRI": 5
+          }
+        }
+      ],
+      "description": "지고 있을 때 깃발을 높이 든 성녀처럼 앞장서 달리며, 팀 전체를 다시 일으켜 세운다."
+    },
+    {
+      "id": "U_SSR-05",
+      "owner": "SSR-05",
+      "name": "셔우드의 기습",
+      "trigger": "counter",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "PAS": 12,
+            "AGI": 8
+          }
+        },
+        {
+          "target": "opponents",
+          "stats": {
+            "DEF": -3
+          }
+        }
+      ],
+      "description": "역습 순간 숲속 의적처럼 수비의 빈틈을 찌르는 패스와 침투로 상대를 무너뜨린다."
+    },
+    {
+      "id": "U_SSR-06",
+      "owner": "SSR-06",
+      "name": "산군의 포효",
+      "trigger": "opening",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "PHY": 12,
+            "DRI": 10
+          }
+        },
+        {
+          "target": "opponents",
+          "stats": {
+            "AGI": -3
+          }
+        }
+      ],
+      "description": "경기 시작과 함께 산의 왕처럼 포효해 상대를 움츠러들게 하고, 힘으로 측면을 뚫는다."
+    },
+    {
+      "id": "U_SSR-07",
+      "owner": "SSR-07",
+      "name": "우루크의 성벽",
+      "trigger": "ahead",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "DEF": 10,
+            "PHY": 10
+          }
+        },
+        {
+          "target": "team",
+          "stats": {
+            "DEF": 2
+          }
+        }
+      ],
+      "description": "앞서는 순간 도시를 지키던 왕의 성벽처럼 골문 앞을 막아서고, 동료들의 수비도 단단히 다잡는다."
+    },
+    {
+      "id": "U_SSR-08",
+      "owner": "SSR-08",
+      "name": "사자를 이긴 괴력",
+      "trigger": "one_on_one",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "PHY": 20,
+            "DEF": 8
+          }
+        }
+      ],
+      "description": "1:1 경합에서 맨손으로 사자를 이긴 괴력이 깨어나, 어떤 공격수도 힘으로 밀어낸다."
+    },
+    {
+      "id": "U_SSR-09",
+      "owner": "SSR-09",
+      "name": "완산주의 기치",
+      "trigger": "behind",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "PAS": 12,
+            "DEF": 6
+          }
+        },
+        {
+          "target": "team",
+          "stats": {
+            "SHO": 2
+          }
+        }
+      ],
+      "description": "열세 속에서 나라를 세운 야망이 깨어나, 직접 전진 패스를 뿌리며 반격을 지휘한다."
+    },
+    {
+      "id": "U_SSR-10",
+      "owner": "SSR-10",
+      "name": "산을 든 도약",
+      "trigger": "one_on_one",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 12,
+            "PHY": 8
+          }
+        }
+      ],
+      "description": "1:1 슈팅 앞에서 바다를 뛰어넘은 원숭이 신처럼 몸을 날려, 불가능해 보이는 공까지 걷어낸다."
+    },
+    {
+      "id": "U_SSR-11",
+      "owner": "SSR-11",
+      "name": "발할라의 부름",
+      "trigger": "late",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 8,
+            "DEF": 8
+          }
+        },
+        {
+          "target": "team",
+          "stats": {
+            "PHY": 2
+          }
+        }
+      ],
+      "description": "경기 막판 전사들을 발할라로 이끄는 여전사처럼 골문을 지키며, 동료들에게 마지막 힘을 불어넣는다."
+    },
+    {
+      "id": "U_SSR-12",
+      "owner": "SSR-12",
+      "name": "철갑 지붕",
+      "trigger": "after_concede",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "DEF": 15,
+            "PHY": 12
+          }
+        },
+        {
+          "target": "team",
+          "stats": {
+            "DEF": 2
+          }
+        }
+      ],
+      "description": "실점 직후 쇠못 박힌 지붕을 덮은 돌격선처럼 골문을 봉쇄하고, 수비진을 다시 정렬한다."
+    },
+    {
+      "id": "U_SSR-13",
+      "owner": "SSR-13",
+      "name": "세상을 밝히는 빛",
+      "trigger": "opening",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "PAS": 2,
+            "AGI": 2,
+            "DRI": 2
+          }
+        },
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 4
+          }
+        }
+      ],
+      "description": "경기 시작과 함께 세상을 밝게 다스린 시조의 빛으로 팀 전체의 움직임을 깨운다."
+    },
+    {
+      "id": "U_SSR-14",
+      "owner": "SSR-14",
+      "name": "홍익인간",
+      "trigger": "late",
+      "duration": 4,
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "PHY": 4,
+            "PAS": 3,
+            "DEF": 2
+          }
+        }
+      ],
+      "description": "경기 막판, 널리 사람을 이롭게 하라는 뜻처럼 동료 모두에게 힘을 나눠 준다."
+    },
+    {
+      "id": "U_SSR-15",
+      "owner": "SSR-15",
+      "name": "열두 과업의 힘",
+      "trigger": "behind",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 12,
+            "PHY": 12
+          }
+        }
+      ],
+      "description": "지고 있을 때 열두 과업을 이겨 낸 영웅의 괴력으로 수비를 밀어내고 강슛을 꽂는다."
+    },
+    {
+      "id": "U_SSR-16",
+      "owner": "SSR-16",
+      "name": "신궁",
+      "trigger": "set_piece",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 15,
+            "PAS": 15
+          }
+        }
+      ],
+      "description": "세트피스 순간 활의 명수처럼 정확히 겨냥한 킥으로 골문과 동료의 발끝을 꿰뚫는다."
+    },
+    {
+      "id": "U_SSR-17",
+      "owner": "SSR-17",
+      "name": "칼리돈의 질주",
+      "trigger": "counter",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 18,
+            "DRI": 12
+          }
+        }
+      ],
+      "description": "역습이 시작되면 누구도 따라잡지 못한 사냥꾼처럼 측면을 질주한다."
+    },
+    {
+      "id": "U_SSR-18",
+      "owner": "SSR-18",
+      "name": "비나의 선율",
+      "trigger": "ahead",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "PAS": 4,
+            "AGI": 2
+          }
+        },
+        {
+          "target": "self",
+          "stats": {
+            "PAS": 5
+          }
+        }
+      ],
+      "description": "앞서는 순간 비나의 선율처럼 팀 전체의 패스에 리듬을 입혀 경기를 조율한다."
+    },
+    {
+      "id": "U_SSR-19",
+      "owner": "SSR-19",
+      "name": "태양 붙잡기",
+      "trigger": "late",
+      "duration": 4,
+      "effects": [
+        {
+          "target": "opponents",
+          "stats": {
+            "AGI": -6
+          }
+        },
+        {
+          "target": "self",
+          "stats": {
+            "PHY": 10,
+            "SHO": 8
+          }
+        }
+      ],
+      "description": "경기 막판 해를 밧줄로 붙잡았던 반신처럼 상대의 발을 묶고, 힘으로 측면을 뚫는다."
+    },
+    {
+      "id": "U_SSR-20",
+      "owner": "SSR-20",
+      "name": "트로이 목마",
+      "trigger": "after_concede",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "opponents",
+          "stats": {
+            "DEF": -3,
+            "PAS": -2
+          }
+        },
+        {
+          "target": "self",
+          "stats": {
+            "PAS": 8
+          }
+        }
+      ],
+      "description": "실점 직후 목마 작전 같은 속임수로 상대 수비를 흐트러뜨리고, 빈틈으로 패스를 찔러 넣는다."
+    },
+    {
+      "id": "U_SSR-21",
+      "owner": "SSR-21",
+      "name": "청룡언월도",
+      "trigger": "one_on_one",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "DEF": 15,
+            "PHY": 10
+          }
+        }
+      ],
+      "description": "1:1 수비에서 언월도를 휘두르듯 단칼에 공을 끊어 내고, 한동안 어떤 돌파도 허락하지 않는다."
+    },
+    {
+      "id": "U_SSR-22",
+      "owner": "SSR-22",
+      "name": "바른스토크의 검",
+      "trigger": "behind",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "SHO": 12,
+            "DEF": 8,
+            "PHY": 6
+          }
+        },
+        {
+          "target": "team",
+          "stats": {
+            "SHO": 2
+          }
+        }
+      ],
+      "description": "지고 있을 때 거목에서 검을 뽑아낸 영웅처럼 직접 전진해 공격에 가담한다."
+    },
+    {
+      "id": "U_SSR-23",
+      "owner": "SSR-23",
+      "name": "메두사의 방패",
+      "trigger": "opening",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "opponents",
+          "stats": {
+            "DRI": -4
+          }
+        },
+        {
+          "target": "self",
+          "stats": {
+            "DEF": 8
+          }
+        }
+      ],
+      "description": "경기 시작과 함께 거울 방패로 상대의 돌파를 굳게 만들고, 날카로운 대인 수비로 공을 끊어 낸다."
+    },
+    {
+      "id": "U_SSR-24",
+      "owner": "SSR-24",
+      "name": "동남풍",
+      "trigger": "behind",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "PAS": 4,
+            "AGI": 3
+          }
+        }
+      ],
+      "description": "열세 속에서 바람의 방향을 바꾸는 계책처럼 팀 전체의 흐름을 뒤집는다."
+    },
+    {
+      "id": "U_SSR-25",
+      "owner": "SSR-25",
+      "name": "걀라르호른",
+      "trigger": "late",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "team",
+          "stats": {
+            "DEF": 3,
+            "AGI": 2
+          }
+        },
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 6
+          }
+        }
+      ],
+      "description": "경기 막판 위기를 알리는 뿔피리처럼 수비진을 깨우고, 누구보다 먼저 반응한다."
+    },
+    {
+      "id": "U_SSR-26",
+      "owner": "SSR-26",
+      "name": "백 개의 눈",
+      "trigger": "set_piece",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 12,
+            "DEF": 12
+          }
+        }
+      ],
+      "description": "세트피스 순간 백 개의 눈을 모두 떠, 어느 방향의 슈팅에도 반응한다."
+    },
+    {
+      "id": "U_SSR-27",
+      "owner": "SSR-27",
+      "name": "폭풍의 출격",
+      "trigger": "after_concede",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "PHY": 12,
+            "AGI": 10
+          }
+        }
+      ],
+      "description": "실점 직후 폭풍의 신처럼 골문을 박차고 나와 공격수를 덮친다."
+    },
+    {
+      "id": "U_SSR-28",
+      "owner": "SSR-28",
+      "name": "괴물 사냥 노트",
+      "trigger": "after_concede",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "opponents",
+          "stats": {
+            "SHO": -5
+          }
+        },
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 5
+          }
+        }
+      ],
+      "description": "실점 장면을 곧바로 분석해, 상대 공격수의 슈팅 습관을 꿰뚫는다."
+    },
+    {
+      "id": "U_SSR-29",
+      "owner": "SSR-29",
+      "name": "방아 찧기 스텝",
+      "trigger": "counter",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "self",
+          "stats": {
+            "AGI": 15,
+            "DRI": 15
+          }
+        }
+      ],
+      "description": "역습 순간 잡히지 않는 술래처럼 빠르게 방향을 바꾸며 수비를 따돌린다."
+    },
+    {
+      "id": "U_SSR-30",
+      "owner": "SSR-30",
+      "name": "정의의 뿔",
+      "trigger": "late",
+      "duration": 5,
+      "effects": [
+        {
+          "target": "opponents",
+          "stats": {
+            "PHY": -4
+          }
+        },
+        {
+          "target": "self",
+          "stats": {
+            "DEF": 10,
+            "PHY": 8
+          }
+        }
+      ],
+      "description": "경기 막판 시비를 가리는 해태처럼 거친 몸싸움을 억누르고 골문을 지킨다."
+    }
+  ]
+}
