@@ -6,7 +6,7 @@
 
 ## 현재 상태
 
-**아직 플레이할 수 있는 게임 코드는 없습니다.** 지금은 기획 데이터, 밸런스 규칙, 그 규칙을 검산하는 도구까지 만들어 둔 상태입니다.
+**그림 없이 글과 버튼으로 돌아가는 뼈대 버전입니다.** 풋살 가이드 → 영입 → 편성 → 리그 경기 → 보상 → 훈련의 흐름을 직접 해 볼 수 있습니다. 영입 확률, 보상, 리그 난이도는 임시값입니다.
 
 | 단계 | 내용 | 상태 |
 |---|---|---|
@@ -17,35 +17,52 @@
 | 5 | 캐릭터 일러스트 | 시작 안 함 |
 | 6 | 스킬 애니메이션·컷인 | 시작 안 함 |
 | 7 | 데이터 JSON 변환 | 완료 (선수·훈련카드·스킬·권역·인연) |
-| 8 | GitHub 문서·데이터 정리 | 진행 중 |
-| 9 | 게임 시스템 구현 | 시작 안 함 |
+| 8 | GitHub 문서·데이터 정리 | 첫 업로드 완료, 계속 갱신 |
+| 9 | 게임 시스템 구현 | 뼈대 진행 중: 경기 엔진, 영입·편성·훈련·리그, 튜토리얼. 그림 없음, 수치 임시 |
 | 10 | Android 앱 | 시작 안 함 |
+
+5·6단계(그림)는 9단계 뼈대를 먼저 만든 뒤 진행하기로 순서를 바꿨습니다.
+
+## 실행하기
+
+Node.js 22.12 이상이 필요합니다. 아래 명령을 실행한 뒤 브라우저에서 http://localhost:8080 을 엽니다. 진행 상황은 그 브라우저에 저장됩니다.
+
+```
+node tools/serve.js
+```
 
 ## 폴더 구조
 
 ```
+index.html                       게임 화면 (뼈대)
 data/
   players/{UR,SSR,SR,R,N}.json   선수 200명 (능력치, OVR, 스킬, 권역, 설명, 원전 해설, 배경 스토리)
   training_cards.json            훈련카드 13종, 등급별 확률, 등급별 성장 한계와 골드
   skills.json                    공용 패시브 27종, UR·SSR 전용 스킬 40개
   regions.json                   신화 권역 7개와 권역 시너지 단계
   bonds.json                     인연 시너지 51개
+  economy.json                   영입 확률, 경기 보상, 리그 상대 (임시값)
+  tutorial.json                  풋살 가이드 문구
 src/systems/
   ovr.js                         포지션별 OVR 계산
   training.js                    훈련카드 사용 규칙
   skills.js                      패시브 수치, 권역·인연 시너지 계산
-tools/                           데이터 검산 스크립트
+  match.js                       경기 엔진
+  club.js                        영입, 훈련, 편성, 리그 경기와 보상
+src/ui/app.js                    화면
+tools/                           검산 스크립트, 개발용 서버(serve.js)
 docs/                            기획 문서
 ```
 
 ## 데이터 검산
 
-Node.js 22.12 이상(LTS)이 필요합니다. 데이터를 고친 뒤에는 세 검사를 모두 실행해 `OK`가 나오는지 확인합니다.
+데이터나 규칙을 고친 뒤에는 네 검사를 모두 실행해 `OK`가 나오는지 확인합니다.
 
 ```
 node tools/check-players.js    # 명단·능력치·OVR·주력 능력치·설명 항목
 node tools/check-training.js   # 훈련 밸런스 기준과 시뮬레이션 표
 node tools/check-skills.js     # 스킬 위력 범위, 권역, 인연의 스토리 근거
+node tools/check-game.js       # 경기 결과 분포, 영입(중복 없음)·훈련·편성·보상 규칙
 ```
 
 ## 문서
@@ -54,3 +71,4 @@ node tools/check-skills.js     # 스킬 위력 범위, 권역, 인연의 스토�
 - [docs/WORLD_SETTING.md](docs/WORLD_SETTING.md): 세계관, 혼과 등급, 신화 권역, 표현 주의 사항
 - [docs/PLAYER_SYSTEM.md](docs/PLAYER_SYSTEM.md): 스킬, 권역 시너지, 인연 시너지
 - [docs/TRAINING_SYSTEM.md](docs/TRAINING_SYSTEM.md): 훈련카드 육성 시스템
+- [docs/CORE_LOOP.md](docs/CORE_LOOP.md): 게임 뼈대, 경기 엔진, 영입 규칙, 임시 수치

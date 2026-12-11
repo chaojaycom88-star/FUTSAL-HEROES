@@ -1,0 +1,21 @@
+{
+  "draft": true,
+  "note": "수치는 모두 임시값이다. 플레이해 보며 맞춘다",
+  "start": { "rarity": "N", "tickets": 10, "gold": 2000 },
+  "recruit": { "rates": { "UR": 0.02, "SSR": 0.08, "SR": 0.2, "R": 0.3, "N": 0.4 } },
+  "rewards": {
+    "win": { "gold": 300, "goldPerStage": 60, "tickets": 2, "cards": 4 },
+    "draw": { "gold": 200, "goldPerStage": 40, "tickets": 1, "cards": 3 },
+    "loss": { "gold": 100, "goldPerStage": 20, "tickets": 1, "cards": 2 }
+  },
+  "league": {
+    "ovrStart": 52,
+    "ovrStep": 2.2,
+    "clubs": [
+      "동네 풋살회", "새벽 조기회", "골목 유나이티드", "번개 풋살단", "푸른 늑대",
+      "남풍 FC", "모래폭풍", "붉은 매", "별빛 원정대", "검은 고래",
+      "은하 유나이티드", "황금 사자", "새벽별 FC", "천둥 군단", "얼음 늑대",
+      "불꽃 기사단", "하늘 정원", "용의 둥지", "폭풍의 왕관", "전설의 전당"
+    ]
+  }
+}

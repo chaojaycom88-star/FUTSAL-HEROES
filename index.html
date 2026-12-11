@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>풋살 히어로즈: 코트의 전설들</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; max-width: 480px; min-height: 100vh; padding: 0 0 72px; background: #eef2ee; color: #1b2620;
+    font: 15px/1.5 system-ui, -apple-system, "Malgun Gothic", sans-serif; }
+  button { font: inherit; border: 0; border-radius: 8px; padding: 8px 14px; background: #1f7a4a; color: #fff; cursor: pointer; }
+  button:disabled { background: #b8c2bc; cursor: default; }
+  button.ghost { background: #fff; color: #1f7a4a; border: 1px solid #1f7a4a; }
+  button.link { background: none; color: #1f7a4a; padding: 4px 0; text-align: left; }
+  h2 { font-size: 18px; margin: 0 0 8px; } h3 { font-size: 15px; margin: 16px 0 6px; } p { margin: 6px 0; }
+  .small, small { font-size: 12px; color: #5b6b62; } .note { font-size: 13px; color: #5b6b62; }
+  #bar { position: sticky; top: 0; z-index: 2; display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    padding: 10px 14px; background: #14432c; color: #fff; font-size: 13px; }
+  #bar:empty { display: none; }
+  #tabs { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 480px; display: flex; background: #fff;
+    border-top: 1px solid #d5ddd8; padding-bottom: env(safe-area-inset-bottom); z-index: 2; }
+  #tabs button { flex: 1; background: none; color: #5b6b62; border-radius: 0; padding: 14px 0; }
+  #tabs button.on { color: #1f7a4a; font-weight: 700; box-shadow: inset 0 3px #1f7a4a; }
+  #toast { position: fixed; bottom: 70px; left: 50%; transform: translateX(-50%); width: calc(100% - 24px); max-width: 456px; z-index: 4;
+    background: #1b2620; color: #fff; padding: 10px 14px; border-radius: 8px; font-size: 14px; }
+  .card { background: #fff; margin: 12px; padding: 14px; border-radius: 12px; }
+  .rar { display: inline-block; min-width: 38px; text-align: center; font-size: 11px; font-weight: 700; border-radius: 4px; padding: 1px 4px; color: #fff; }
+  .rar.UR { background: #c2410c; } .rar.SSR { background: #7e22ce; } .rar.SR { background: #1d4ed8; } .rar.R { background: #15803d; } .rar.N { background: #6b7280; }
+  .row { display: flex; align-items: center; gap: 8px; width: 100%; margin: 4px 0; background: #f6f8f6; color: inherit; text-align: left; }
+  .row b { flex: 1; font-weight: 600; } .pos { font-size: 12px; color: #5b6b62; } .ovr { font-weight: 700; min-width: 32px; text-align: right; }
+  .nowrap { white-space: nowrap; margin-right: 6px; }
+  .tag { font-size: 11px; background: #dcfce7; color: #166534; border-radius: 4px; padding: 0 5px; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+  .chip { background: #eef2ee; color: #1b2620; padding: 4px 10px; font-size: 13px; } .chip.on { background: #1f7a4a; color: #fff; }
+  .btns { display: flex; gap: 8px; margin: 10px 0; }
+  .steps { list-style: none; padding: 0; margin: 0; } .steps .done { color: #5b6b62; text-decoration: line-through; }
+  .court { position: relative; aspect-ratio: 3 / 4; margin: 10px 0; background: #2f8f5b; border: 3px solid #e8f5ec; border-radius: 6px; overflow: hidden; }
+  .court i { position: absolute; border: 2px solid rgba(255,255,255,.55); }
+  .court .half { left: 0; right: 0; top: 50%; border-width: 2px 0 0; }
+  .court .circle { left: 50%; top: 50%; width: 22%; aspect-ratio: 1; border-radius: 50%; transform: translate(-50%, -50%); }
+  .court .box { left: 30%; width: 40%; height: 12%; border-radius: 0 0 50% 50% / 0 0 100% 100%; }
+  .court .box.top { top: -2px; } .court .box.bottom { bottom: -2px; transform: scaleY(-1); }
+  .spot { position: absolute; transform: translate(-50%, -50%); }
+  .lbl { display: flex; flex-direction: column; align-items: center; background: #fff; border-radius: 8px; padding: 4px 10px; }
+  .slot { display: flex; flex-direction: column; align-items: center; min-width: 92px; background: #fff; color: #1b2620; padding: 4px 8px; line-height: 1.3; }
+  .slot b { font-size: 13px; } .slot span { font-weight: 700; color: #1f7a4a; } .slot.sel { outline: 3px solid #facc15; }
+  #modal { position: fixed; inset: 0; z-index: 3; background: rgba(0,0,0,.45); display: flex; align-items: flex-end; justify-content: center; }
+  #modal[hidden] { display: none; }
+  .sheet { position: relative; width: 100%; max-width: 480px; max-height: 92vh; overflow: auto; background: #fff; border-radius: 14px 14px 0 0; padding: 16px 16px 32px; }
+  .close { position: absolute; right: 10px; top: 10px; background: #eef2ee; color: #1b2620; padding: 4px 10px; }
+  .stats { width: 100%; border-collapse: collapse; font-size: 14px; } .stats th { text-align: left; width: 1%; white-space: nowrap; } .stats th small { margin-left: 4px; }
+  .stats td { padding: 2px 4px; } .stats tr.key th { color: #c2410c; } .barcell { width: 100%; }
+  .bar { height: 8px; background: #eef2ee; border-radius: 4px; } .bar i { display: block; height: 100%; background: #1f7a4a; border-radius: 4px; }
+  .grow { text-align: right; white-space: nowrap; }
+  .cond { display: inline-block; font-size: 12px; background: #fef3c7; color: #92400e; border-radius: 4px; padding: 0 6px; margin-right: 4px; }
+  .cards { list-style: none; padding: 0; margin: 0; } .cards li { display: flex; align-items: center; gap: 6px; padding: 6px 0; border-bottom: 1px solid #eef2ee; }
+  .cards li span { flex: 1; display: flex; flex-direction: column; } .cards select { font: inherit; padding: 6px; }
+  details { margin: 6px 0; } summary { cursor: pointer; color: #1f7a4a; }
+  .rates { width: 100%; border-collapse: collapse; margin-top: 8px; } .rates td, .rates th { padding: 4px; text-align: center; border-bottom: 1px solid #eef2ee; }
+  .result.win { border-top: 4px solid #1f7a4a; } .result.draw { border-top: 4px solid #a3a3a3; } .result.loss { border-top: 4px solid #b91c1c; }
+  .score { font-size: 18px; } .score b { font-size: 26px; margin: 0 6px; }
+  .timeline { list-style: none; padding: 0; margin: 8px 0; } .timeline li { padding: 4px 8px; border-radius: 6px; margin: 2px 0; }
+  .timeline .us { background: #e7f6ec; } .timeline .them { background: #fdeceb; margin-left: 28px; }
+  .timeline .half { text-align: center; color: #5b6b62; font-size: 12px; } .min { display: inline-block; width: 34px; font-weight: 700; }
+  .guide { margin: 12px; padding: 20px 16px; background: #fff; border-radius: 12px; }
+  .guide ul { padding-left: 20px; } .guide li { margin: 6px 0; } .pager { color: #5b6b62; font-size: 13px; }
+  .nav { display: flex; justify-content: space-between; margin-top: 18px; } .skip { display: block; margin: 12px auto 0; }
+</style>
+</head>
+<body>
+<header id="bar"></header>
+<main id="view"><p class="card">불러오는 중…</p></main>
+<nav id="tabs"></nav>
+<div id="toast" hidden></div>
+<div id="modal" hidden></div>
+<script type="module" src="src/ui/app.js"></script>
+</body>
+</html>
