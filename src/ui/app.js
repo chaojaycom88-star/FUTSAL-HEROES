@@ -191,22 +191,61 @@ function recruitView() {
     ${ui.recruited ? `<section class="card"><h2>새로 합류한 선수</h2>${ui.recruited.map((p) => rowOf(p)).join('')}</section>` : ''}`;
 }
 
-// ── 경기 ──
+// ── 실시간 경기 화면(임시 5대5) ──
 function matchView() {
   const opp = opponent(data, save.stage);
   const last = economy.league.clubs.length;
   const m = ui.match;
-  const result = m && `<section class="card result ${m.outcome}"><h2>${RESULT[m.outcome]}</h2>
-      <p class="score">우리 팀 <b>${m.result.score[0]} : ${m.result.score[1]}</b> ${esc(m.opponent.name)}</p>
-      <ol class="timeline">${m.result.events.map((e, i, a) => `${e.minute >= 20 && (i === 0 || a[i - 1].minute < 20) ? '<li class="half">후반</li>' : ''}
-        <li class="${e.team ? 'them' : 'us'}"><span class="min">${e.minute + 1}'</span>${e.type === 'goal'
-          ? `골 · ${esc(e.player)} <small>${SIT[e.situation]}</small>` : `전용 스킬 「${esc(e.skill)}」 · ${esc(e.player)}`}</li>`).join('') || '<li>골이 없었습니다.</li>'}</ol>
-      <h3>보상</h3><p>골드 +${m.reward.gold} · 영입권 +${m.reward.tickets}</p>
-      <ul class="small">${m.reward.cards.map((c) => `<li>${esc(cardName(c))}${cardOf(c).card.position ? ` <small>(${cardOf(c).card.position} 전용)</small>` : ''}</li>`).join('')}</ul></section>`;
-  return `${result || ''}<section class="card"><h2>리그 ${opp.stage}단계${opp.stage === last ? ' (최종)' : ''}</h2>
-      <p>상대 <b>${esc(opp.name)}</b> · OVR ${opp.ovr}</p><p>우리 팀 OVR ${teamOvr()}</p>
-      <button data-act="play">${m ? '다음 경기' : '경기 시작'}</button>
-      <p class="note">경기는 40분 동안 자동으로 진행됩니다. 이기면 다음 단계로 올라갑니다.</p></section>`;
+  const homePlayers = save.lineup.map((id) => data.byId[id]);
+  const awayPlayers = opp.players;
+  const homeSpots = [[7,50],[27,50],[34,24],[34,76],[45,50]];
+  const awaySpots = [[93,50],[73,50],[66,24],[66,76],[55,50]];
+  const avatar = (p, i, side, spot) => {
+    const [x,y] = spot;
+    return \`<div class="arena-player \${side}" style="left:\${x}%;top:\${y}%;--delay:\${i * .13}s">
+      <div class="arena-avatar"><svg viewBox="0 0 48 64" aria-hidden="true">
+        <ellipse cx="24" cy="61" rx="13" ry="2.5" fill="#07111f88"/>
+        <path class="hair" d="M14 13 Q13 2 24 2 Q36 2 35 14 L32 19 L16 19Z"/>
+        <ellipse class="skin" cx="24" cy="16" rx="9" ry="11"/>
+        <path class="hair" d="M15 12 Q17 3 25 5 Q32 4 34 12 Q27 9 22 10 Q18 13 15 12Z"/>
+        <path class="jersey" d="M16 27 L8 31 L3 43 L9 46 L14 38 L14 51 L34 51 L34 38 L39 46 L45 43 L40 31 L32 27 L28 25 L20 25Z"/>
+        <path class="trim" d="M18 26 L24 31 L30 26 L28 23 L20 23Z"/>
+        <path class="shorts" d="M14 49 L34 49 L32 58 L26 58 L24 53 L21 58 L15 58Z"/>
+        <path class="sock" d="M15 57 L21 57 L20 62 L14 62Z M27 57 L33 57 L34 62 L28 62Z"/>
+        <path d="M12 62 L21 62 L21 64 L10 64Z M28 62 L37 62 L38 64 L27 64Z" fill="#171c25"/>
+      </svg><span class="arena-number">\${i+1}</span></div>
+      <span class="arena-name">\${esc(p.name)}</span><span class="arena-pos">\${p.position}</span></div>\`;
+  };
+  const home = homePlayers.map((p,i)=>avatar(p,i,"home",homeSpots[i])).join("");
+  const away = awayPlayers.map((p,i)=>avatar(p,i,"away",awaySpots[i])).join("");
+  const result = m && \`<div class="arena-panel"><h3>\${RESULT[m.outcome]} · 경기 결과</h3>
+      <p>우리 팀 <b>\${m.result.score[0]} : \${m.result.score[1]}</b> \${esc(m.opponent.name)}</p>
+      <p>보상: 골드 +\${m.reward.gold} · 영입권 +\${m.reward.tickets}</p>
+      <ol class="timeline">\${m.result.events.map((e) => \`<li class="\${e.team ? 'them' : 'us'}"><span class="min">\${e.minute + 1}'</span>\${e.type === 'goal'
+        ? \`골 · \${esc(e.player)} <small>\${SIT[e.situation]}</small>\` : \`전용 스킬 「\${esc(e.skill)}」 · \${esc(e.player)}\`}</li>\`).join("") || "<li>골이 없었습니다.</li>"}</ol></div>\`;
+  return \`<section class="arena-page">
+    <div class="arena-scoreboard">
+      <div class="arena-team">BLUE LEGENDS<small>우리 팀 · OVR \${teamOvr()}</small></div>
+      <div><div class="arena-score">\${m ? m.result.score[0] + " : " + m.result.score[1] : "0 : 0"}</div>
+        <div class="arena-clock">\${m ? "FULL TIME" : "MATCH READY"} · 40:00</div></div>
+      <div class="arena-team">\${esc(opp.name.toUpperCase())}<small>상대 팀 · OVR \${opp.ovr}</small></div>
+    </div>
+    <div class="arena-court">
+      <i class="line midline"></i><i class="line center-ring"></i><i class="line box-left"></i><i class="line box-right"></i>
+      <i class="goal left"></i><i class="goal right"></i><i class="spot"></i><div class="arena-lights"></div>
+      \${home}\${away}<div class="arena-ball"></div>
+    </div>
+    <div class="arena-caption"><span>◀ 우리 팀 공격 방향</span><span>상대 팀 공격 방향 ▶</span></div>
+    <div class="arena-controls">
+      <button class="primary" data-act="play">\${m ? "다음 경기 진행" : "경기 시작"}</button>
+      <button data-act="tab" data-arg="lineup">선수 / 전술 편성</button>
+    </div>
+    <div class="arena-panel"><h3>경기 지휘</h3>
+      <p>우리 팀 5명과 상대 팀 5명이 경기장에 배치되어 있어. 현재는 같은 임시 선수 아바타를 사용하며, 선수별 이름·포지션·좌표는 각각 독립적으로 표시돼.</p>
+      <p>다음 단계에서 패스·드리블·슈팅·수비 행동에 따라 공과 선수의 위치가 바뀌는 실시간 경기 엔진으로 확장할 수 있어.</p>
+    </div>
+    \${result || ""}
+  </section>\`;
 }
 
 const VIEWS = { home: homeView, squad: squadView, lineup: lineupView, recruit: recruitView, match: matchView };
